@@ -89,7 +89,7 @@ end
 ```ruby
 # 结合: https://github.com/lanrion/weixin_authorize(建议选用此gem的Redis存access_token方案)
 def generate_menu
-  weixin_client ||= WeixinAuthorize::Client.new(@current_public_account.app_key, @current_public_account.app_secret)
+  weixin_client = WeixinAuthorize::Client.new(@current_public_account.app_key, @current_public_account.app_secret)
   menu   = @current_public_account.build_menu
   result = weixin_client.create_menu(menu)
   set_error_message(result["errmsg"]) if result["errcode"] != 0
