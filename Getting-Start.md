@@ -20,6 +20,8 @@ config.public_account_class = "PublicAccount"
 ``` 
 注意 **PublicAccount** 是你保存公众账号的Model名字。
 
+查看在线例子：https://github.com/lanrion/weixin_rails_middleware_example/blob/master/config/initializers/weixin_rails_middleware.rb#L10
+
 **如果使用了第一种场合，则需要跑如下命令：**
 ```ruby
 rails generate weixin_rails_middleware:migration public_account_model_name
@@ -50,6 +52,8 @@ end
 
 注意：**weixin_secret_key** 和 **weixin_token** 两个字段，如果没有赋值，则会自动生成。建议不要让用户去填写这两个字段的值，让weixin_rails_middleware 自动生成即可。
 
+查看在线例子：https://github.com/lanrion/weixin_rails_middleware_example/blob/master/db/migrate/20140324070325_add_weixin_secret_key_and_weixin_token_to_users.rb
+
 **注意：上传操作完之后，请重启Server！确保生效。**
 
 ### 第二种场合：只支持个人公众账号，即不需要把公众账号保存到数据库中：
@@ -60,6 +64,7 @@ config.weixin_token_string  = 'c06a2a40256fdeb47ff0c7cc'
 config.weixin_secret_string = 'J92Eba24yRpG-s9LGYOA03FcnULHYFYs'
 ```
 **weixin_token_string：**  微信Token值；
+
 **weixin_secret_string：** 微信服务URL配置中，此值用来避免真正使用的Token值暴露在URL上，提高安全性。
   
 默认情况下，在生成 `weixin_rails_middleware.rb`时，会使用`SecureRandom`自动生成 **weixin_token_string** 和 **weixin_secret_string** 的值
@@ -98,8 +103,9 @@ http://2e13a461.ngrok.com/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
 http://2e13a461.ngrok.com/company_name/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
 ```
 
-举个生成微信服务URL与Token的例子：
-public_account，是你保存的其中一个公众账号的实例：
+* 举个生成微信服务URL与Token的例子：
+
+`public_account` 是你保存的其中一个公众账号的实例：
 
 `网站的地址为：` http://2e13a461.ngrok.com
 
@@ -125,6 +131,8 @@ Token：c06a2a40256fdeb47ff0c7cc
 
 即可复制使用到微信服务器配置中。
 
+查看在线例子：https://github.com/lanrion/weixin_rails_middleware_example/blob/master/app/views/users/index.html.erb#L16
+
 ### 配置注意事项
 
 > 注意： 第一种场合和第二种场合，只能任选一种，如果两种同时配置，会默认使用第二种场合。
@@ -138,3 +146,4 @@ app/decorators/controllers/weixin_rails_middleware/weixin_controller_decorator.r
 ```
 
 里面已经做好了微信所有信息类型的逻辑判断，请在结合微信开发文档来使用。
+查看在线例子：https://github.com/lanrion/weixin_rails_middleware_example/blob/master/app/decorators/controllers/weixin_rails_middleware/weixin_controller_decorator.rb
