@@ -83,26 +83,6 @@ Token：c06a2a40256fdeb47ff0c7cc
 weixin_engine.weixin_index_url(public_account.weixin_secret_key)
 ```
 
-* 配置
- 
-```ruby
-config.engine_path = "/" # 默认值
-```
-在你的项目的 `routes.rb` 中引用：
-```ruby
-mount WeixinRailsMiddleware::Engine, at: WeixinRailsMiddleware.config.engine_path
-```
-生成的效果：
-* 默认情况，即不做任何的改动：
-```ruby
-http://2e13a461.ngrok.com/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
-```
-* 配置后
-`config.engine_path = "company_name"`， 那么生成的微信服务器URL是：
-```ruby
-http://2e13a461.ngrok.com/company_name/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
-```
-
 * 举个生成微信服务URL与Token的例子：
 
 `public_account` 是你保存的其中一个公众账号的实例：
@@ -112,8 +92,6 @@ http://2e13a461.ngrok.com/company_name/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
 `weixin_secret_key` 的值为 J92Eba24yRpG-s9LGYOA03FcnULHYFYs
 
 `weixin_token` 的值为 c06a2a40256fdeb47ff0c7cc
-
-`config.engine_path` 的值为默认值
 
 则在`app/views/public_accounts/show.html.erb`中：
 
