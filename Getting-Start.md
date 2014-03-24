@@ -93,10 +93,37 @@ mount WeixinRailsMiddleware::Engine, at: WeixinRailsMiddleware.config.engine_pat
 http://2e13a461.ngrok.com/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
 ```
 * 配置后
-`config.engine_path = "company_name"`， 那么生成的链接是：
+`config.engine_path = "company_name"`， 那么生成的微信服务器URL是：
 ```ruby
 http://2e13a461.ngrok.com/company_name/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
 ```
+
+举个生成微信服务URL与Token的例子：
+public_account，是你保存的其中一个公众账号的实例：
+
+`网站的地址为：` http://2e13a461.ngrok.com
+
+`weixin_secret_key` 的值为 J92Eba24yRpG-s9LGYOA03FcnULHYFYs
+
+`weixin_token` 的值为 c06a2a40256fdeb47ff0c7cc
+
+`config.engine_path` 的值为默认值
+
+则在`app/views/public_accounts/show.html.erb`中：
+
+```ruby
+URL：<%= weixin_engine.weixin_index_url(public_account.weixin_secret_key) %>
+Token：<%= publiac_account.weixin_token %>
+```
+
+则会生成：
+
+```html
+URL：http://2e13a461.ngrok.com/weixin/J92Eba24yRpG-s9LGYOA03FcnULHYFYs
+Token：c06a2a40256fdeb47ff0c7cc
+```
+
+即可复制使用到微信服务器配置中。
 
 ### 配置注意事项
 
