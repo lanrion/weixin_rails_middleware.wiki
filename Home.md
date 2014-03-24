@@ -1,1 +1,1 @@
-Welcome to the weixin_rails_middleware wiki!
+[Getting Start](https://github.com/lanrion/weixin_rails_middleware/wiki/Getting-Start)
