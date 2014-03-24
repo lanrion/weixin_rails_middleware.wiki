@@ -1,0 +1,1 @@
+Welcome to the weixin_rails_middleware wiki!
