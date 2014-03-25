@@ -58,8 +58,6 @@ include WeixinRailsMiddleware::AutoGenerateWeixinTokenSecretKey
 
 查看在线例子：https://github.com/lanrion/weixin_rails_middleware_example/blob/master/db/migrate/20140324070325_add_weixin_secret_key_and_weixin_token_to_users.rb
 
-**注意：上传操作完之后，请重启Server！确保生效。**
-
 ### 第二种场合：只支持个人公众账号，即不需要把公众账号保存到数据库中：
 前往 `config/initializers/weixin_rails_middleware.rb`，
   
