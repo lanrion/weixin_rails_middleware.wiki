@@ -7,7 +7,7 @@
  <FromUserName><![CDATA[fromUser]]></FromUserName> 
  <CreateTime>1348831860</CreateTime>
  <MsgType><![CDATA[text]]></MsgType>
- <Content><![CDATA[this is a test]]></Content>
+ <Content><![CDATA[首页]]></Content>
  <MsgId>1234567890123456</MsgId>
  </xml>
 ```
@@ -24,7 +24,7 @@
 <FromUserName><![CDATA[fromUser]]></FromUserName>
 <CreateTime>12345678</CreateTime>
 <MsgType><![CDATA[text]]></MsgType>
-<Content><![CDATA[你好]]></Content>
+<Content><![CDATA[欢迎你。]]></Content>
 </xml>
 ```
 
