@@ -50,7 +50,11 @@ end
 ```
 然后执行 `rake db:migrate`，生成两个字段到数据库。
 
-注意：**weixin_secret_key** 和 **weixin_token** 两个字段，如果没有赋值，则会自动生成。建议不要让用户去填写这两个字段的值，让weixin_rails_middleware 自动生成即可。
+另外一方面，同时会向你的 `app/models/public_accounts.rb` 添加一行代码：
+```ruby
+include WeixinRailsMiddleware::AutoGenerateWeixinTokenSecretKey
+```
+这行代码的作用在于自动生成 **weixin_secret_key** 和 **weixin_token** 两个字段的值，建议不要让用户去填写这两个字段的值，让程序自动生成，如果你想自己定制**weixin_secret_key** 和 **weixin_token** 两个字段的值，删除`include WeixinRailsMiddleware::AutoGenerateWeixinTokenSecretKey` 这行代码即可。
 
 查看在线例子：https://github.com/lanrion/weixin_rails_middleware_example/blob/master/db/migrate/20140324070325_add_weixin_secret_key_and_weixin_token_to_users.rb
 
