@@ -61,7 +61,7 @@
 2. `reply_news_message(from=nil, to=nil, articles) # articles为 数组` 
 
 生成文章列表，此例只有一个：
-```
+```ruby
 articles = [generate_article("title1", "description1","picurl","url")]
 reply_news_message(articles)
 ```
@@ -88,12 +88,12 @@ reply_news_message(articles)
 
 可以使用到的辅助方法为：
 
-```
+```ruby
 generate_music(title, desc, music_url, hq_music_url)
 reply_music_message(from=nil, to=nil, music) # from, to 为可选参数
 ```
 举个例子：
-```
+```ruby
 music = generate_music("title", "desc", "music_url", "hq_music_url")
 reply_music_message(music)
 ```
