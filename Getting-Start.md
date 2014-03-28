@@ -87,7 +87,7 @@ weixin_engine.weixin_index_url(public_account.weixin_secret_key)
 
 * 举个生成微信服务URL与Token的例子：
 
-`public_account` 是你保存的其中一个公众账号的实例：
+`@public_account` 是你保存的其中一个公众账号的实例：
 
 `网站的地址为：` http://2e13a461.ngrok.com
 
@@ -98,8 +98,8 @@ weixin_engine.weixin_index_url(public_account.weixin_secret_key)
 则在`app/views/public_accounts/show.html.erb`中：
 
 ```ruby
-URL：<%= weixin_engine.weixin_index_url(public_account.weixin_secret_key) %>
-Token：<%= publiac_account.weixin_token %>
+URL：<%= weixin_engine.weixin_index_url(@public_account.weixin_secret_key) %>
+Token：<%= @publiac_account.weixin_token %>
 ```
 
 则会生成：
