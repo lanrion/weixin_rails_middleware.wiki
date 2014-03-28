@@ -11,14 +11,13 @@
  <MsgId>1234567890123456</MsgId>
  </xml>
 ```
-
 我们服务端根据“首页”这个关键字，可能会有以下几种情况：
 
 ### 回复文本信息，
 
 查询到需要返回的是一个 简单的文本信息，比如 “欢迎你。”，微信要求我们返回的XML格式为：
 
-```
+```xml
 <xml>
 <ToUserName><![CDATA[toUser]]></ToUserName>
 <FromUserName><![CDATA[fromUser]]></FromUserName>
