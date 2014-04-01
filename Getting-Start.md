@@ -99,7 +99,7 @@ weixin_engine.weixin_index_url(public_account.weixin_secret_key)
 
 ```ruby
 URL：<%= weixin_engine.weixin_index_url(@public_account.weixin_secret_key) %>
-Token：<%= @publiac_account.weixin_token %>
+Token：<%= @public_account.weixin_token %>
 ```
 
 则会生成：
