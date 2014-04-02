@@ -13,4 +13,7 @@ WeiXinUniqueToken.generate(generator: :urlsafe_base64, size: 32).downcase
 再举个生成 **base64** 例子：
 ```ruby
 WeiXinUniqueToken.generate(generator: :base64, size: 32)
-``
+```
+
+详细实现请查看：
+https://github.com/lanrion/weixin_rails_middleware/blob/master/lib/weixin_rails_middleware/helpers/unique_token_helper.rb
