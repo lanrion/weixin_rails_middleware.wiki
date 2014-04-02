@@ -3,3 +3,5 @@
 [实现自定义菜单](https://github.com/lanrion/weixin_rails_middleware/wiki/DIY-menu)
 
 [生成微信信息使用方法](https://github.com/lanrion/weixin_rails_middleware/wiki/Generate-message-helpers)
+
+[自动生成weixin_token和weixin_secret_key的辅助方法](https://github.com/lanrion/weixin_rails_middleware/wiki/helper-for-weixin_token-and-weixin_secret_key) 
