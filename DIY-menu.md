@@ -12,11 +12,11 @@ class CreateDiymenus < ActiveRecord::Migration
   def change
     create_table :diymenus do |t|
       t.integer :public_account_id
-      t.integer :parent_id ＃所属父级菜单，如果当前是父级菜单，则此值为空
+      t.integer :parent_id # 所属父级菜单，如果当前是父级菜单，则此值为空
       t.string :name
       t.string :key  
       t.string :url
-      t.boolean :is_show ＃ 是否显示
+      t.boolean :is_show # 是否显示
       t.integer :sort    # 排序功能
 
       t.timestamps
@@ -75,7 +75,7 @@ has_many :parent_menus, ->{includes(:sub_menus).where(parent_id: nil, is_show: t
     Jbuilder.encode do |json|
       json.button (parent_menus) do |menu|
         json.name menu.name
-        if menu.sub_menus.present?
+        if menu.has_sub_menu?
           json.sub_button(menu.sub_menus) do |sub_menu|
             json.type sub_menu.type
             json.name sub_menu.name
