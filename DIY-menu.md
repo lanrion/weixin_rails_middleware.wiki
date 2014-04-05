@@ -1,5 +1,10 @@
 ## 自定义菜单的实现
 
+### 此实现测试通过的条件：
+
+* gem 'rails', '4.0.2'
+* gem 'jbuilder', '~> 1.2'
+
 ### 数据库设计:
 
 ```ruby
@@ -7,11 +12,12 @@ class CreateDiymenus < ActiveRecord::Migration
   def change
     create_table :diymenus do |t|
       t.integer :public_account_id
-      t.integer :parent_id
+      t.integer :parent_id ＃所属父级菜单，如果当前是父级菜单，则此值为空
       t.string :name
-      t.string :key
-      t.boolean :is_show
+      t.string :key  
       t.string :url
+      t.boolean :is_show ＃ 是否显示
+      t.integer :sort    # 排序功能
 
       t.timestamps
     end
@@ -33,7 +39,7 @@ class Diymenu < ActiveRecord::Base
 
   belongs_to :public_account
 
-  has_many :sub_menus, ->{where(is_show: true).limit(5)}, class_name: "Diymenu", foreign_key: :parent_id
+  has_many :sub_menus, ->{where(is_show: true).order("sort").limit(5)}, class_name: "Diymenu", foreign_key: :parent_id
 
   def has_sub_menu?
     sub_menus.present?
@@ -62,7 +68,8 @@ class PublicAccount < ActiveRecord::Base
 # 自定义菜单
 has_many :diymenus, dependent: :destroy
 
-has_many :parent_menus, ->{includes(:sub_menus).where(parent_id: nil, is_show: true).limit(3)}, class_name: "Diymenu", foreign_key: :public_account_id
+# 当前公众账号的所有父级菜单
+has_many :parent_menus, ->{includes(:sub_menus).where(parent_id: nil, is_show: true).order("sort").limit(3)}, class_name: "Diymenu", foreign_key: :public_account_id
 
   def build_menu
     Jbuilder.encode do |json|
