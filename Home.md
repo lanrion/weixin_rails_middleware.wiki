@@ -7,3 +7,5 @@
 [自动生成weixin_token和weixin_secret_key的辅助方法](https://github.com/lanrion/weixin_rails_middleware/wiki/helper-for-weixin_token-and-weixin_secret_key) 
 
 [开发必读注意事项](https://github.com/lanrion/weixin_rails_middleware/wiki/develop-read-notes)
+
+[辅助开发工具推荐](https://github.com/lanrion/weixin_rails_middleware/wiki/develop-tools)
