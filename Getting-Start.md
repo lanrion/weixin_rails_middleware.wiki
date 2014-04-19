@@ -82,7 +82,7 @@ Token：c06a2a40256fdeb47ff0c7cc
 
 * 生成微信服务器URL
 ```ruby
-weixin_engine.weixin_index_url(public_account.weixin_secret_key)
+weixin_engine.weixin_server_url(public_account.weixin_secret_key)
 ```
 
 * 举个生成微信服务URL与Token的例子：
@@ -98,7 +98,7 @@ weixin_engine.weixin_index_url(public_account.weixin_secret_key)
 则在`app/views/public_accounts/show.html.erb`中：
 
 ```ruby
-URL：<%= weixin_engine.weixin_index_url(@public_account.weixin_secret_key) %>
+URL：<%= weixin_engine.weixin_server_url(@public_account.weixin_secret_key) %>
 Token：<%= @public_account.weixin_token %>
 ```
 
@@ -230,5 +230,5 @@ WeixinRailsMiddleware::WeixinController.class_eval do
     end
 end
 ```
-或者猛击 https://github.com/lanrion/weixin_rails_middleware/blob/master/lib/generators/templates/weixin_controller.rb
+或者猛击, 最新以下面链接内容为主: https://github.com/lanrion/weixin_rails_middleware/blob/master/lib/generators/templates/weixin_controller.rb
 里面已经做好了微信所有信息类型的逻辑判断，请在结合微信开发文档来使用。
