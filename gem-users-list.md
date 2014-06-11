@@ -1,3 +1,5 @@
+如果您或者您的公司正在使用，可以加入使用者列表，目前已知公司有：
+
 [上海垚盛信息技术有限公司](http://www.mooogo.com)
 
 [广州乐豆信息技术有限公司(Beansmile)](http://www.beansmile.com)
