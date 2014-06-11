@@ -9,3 +9,5 @@
 [开发必读注意事项](https://github.com/lanrion/weixin_rails_middleware/wiki/develop-read-notes)
 
 [辅助开发工具推荐](https://github.com/lanrion/weixin_rails_middleware/wiki/develop-tools)
+
+[使用公司列表](https://github.com/lanrion/weixin_rails_middleware/wiki/gem-users-list)
