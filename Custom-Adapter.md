@@ -10,7 +10,7 @@ end
 ### 实现对应的`MyWeixinAdapter`:
 ```ruby
 # encoding: utf-8
-class UdeskWeixinAdapter < WeixinRailsMiddleware::WexinAdapter
+class MyWeixinAdapter < WeixinRailsMiddleware::WexinAdapter
 
   def check_weixin_legality
     return render_authorize_result if !is_weixin_secret_key_valid?
