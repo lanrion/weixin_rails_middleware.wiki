@@ -232,3 +232,7 @@ end
 ```
 或者猛击, 最新以下面链接内容为主: https://github.com/lanrion/weixin_rails_middleware/blob/master/lib/generators/templates/weixin_controller.rb
 里面已经做好了微信所有信息类型的逻辑判断，请在结合微信开发文档来使用。
+
+## 自定义场合
+如果以上两种方式不适用你现在的业务，想自己定制，请前往：https://github.com/lanrion/weixin_rails_middleware/wiki/Custom-Adapter
+查看教程，定制自己的适配器。
