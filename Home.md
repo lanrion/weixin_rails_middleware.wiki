@@ -13,3 +13,5 @@
 [辅助开发工具推荐](https://github.com/lanrion/weixin_rails_middleware/wiki/develop-tools)
 
 [使用公司列表](https://github.com/lanrion/weixin_rails_middleware/wiki/gem-users-list)
+
+[实现消息体签名及加解密](https://github.com/lanrion/weixin_rails_middleware/wiki/msg-encryption-decipher)
