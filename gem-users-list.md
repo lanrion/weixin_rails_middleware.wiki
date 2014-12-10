@@ -5,4 +5,5 @@
 [广州乐豆信息技术有限公司(Beansmile)](http://www.beansmile.com)
 
 [杭州脸脸会网络技术有限公司](http://w.dface.cn/)
+
 [广东巨原纱窗有限公司](http://www.juyuansc.cn)
