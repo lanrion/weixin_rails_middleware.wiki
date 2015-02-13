@@ -7,3 +7,5 @@
 [杭州脸脸会网络技术有限公司](http://w.dface.cn/)
 
 [广东巨原纱窗有限公司](http://www.juyuansc.cn)
+
+[北京沃丰时代数据科技有限公司](http://www.udesk.cn/)
