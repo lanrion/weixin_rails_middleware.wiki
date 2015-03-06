@@ -15,3 +15,6 @@
 [使用公司列表](https://github.com/lanrion/weixin_rails_middleware/wiki/gem-users-list)
 
 [实现消息体签名及加解密](https://github.com/lanrion/weixin_rails_middleware/wiki/msg-encryption-decipher)
+
+如果你觉得我的gem对你有帮助，欢迎打赏支持，:smile:
+![](https://raw.githubusercontent.com/lanrion/my_config/master/imagex/donation_me.png)
