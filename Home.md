@@ -1,3 +1,5 @@
+[微信开发者论坛](http://weixin-dev.com/topics)
+
 [Getting Start](https://github.com/lanrion/weixin_rails_middleware/wiki/Getting-Start)
 
 [Custom Adapter](https://github.com/lanrion/weixin_rails_middleware/wiki/Custom-Adapter)
