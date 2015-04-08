@@ -38,7 +38,7 @@ end
 ### 举一个简单的例子
 ```ruby
 # encoding: utf-8
-class UdeskWeixinAdapter < WeixinRailsMiddleware::WexinAdapter
+class MyWeixinAdapter < WeixinRailsMiddleware::WexinAdapter
   attr_accessor :company
 
   def check_weixin_legality
