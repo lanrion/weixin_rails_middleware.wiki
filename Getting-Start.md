@@ -7,7 +7,6 @@ gem 'weixin_rails_middleware'
 # 如果你需要使用master代码，你可以如下：
 gem 'weixin_rails_middleware', git: "https://github.com/lanrion/weixin_rails_middleware.git"
 ```
-
 * 执行 `rails generate weixin_rails_middleware:install`, 会生成:
   * `config/initializers/weixin_rails_middleware.rb`
   * `app/decorators/controllers/weixin_rails_middleware/weixin_controller_decorator.rb`
@@ -15,6 +14,7 @@ gem 'weixin_rails_middleware', git: "https://github.com/lanrion/weixin_rails_mid
 ## 适用场合
 
 ### 第一种场合：支持多个公众账号，类似微盟的情况：
+如果只是开发自己的公众号，直接下拉到第二种场合。
 前往 `config/initializers/weixin_rails_middleware.rb`， 
   
 ```ruby
