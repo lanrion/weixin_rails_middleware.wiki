@@ -14,7 +14,8 @@ gem 'weixin_rails_middleware', git: "https://github.com/lanrion/weixin_rails_mid
 ## 适用场合
 
 ### 第一种场合：支持多个公众账号，类似微盟的情况：
-如果只是开发自己的公众号，直接下拉到第二种场合。
+温馨提示：如果只是开发自己的公众号，直接下拉到第二种场合。
+
 前往 `config/initializers/weixin_rails_middleware.rb`， 
   
 ```ruby
