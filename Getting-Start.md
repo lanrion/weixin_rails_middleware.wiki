@@ -1,10 +1,12 @@
 ## 安装: bundle intall
 
 * 安装最新的版本
-`gem 'weixin_rails_middleware'`
-
-* 或者安装master最新的代码库更新，注意：可能不稳定
-`gem 'weixin_rails_middleware', git: "https://github.com/lanrion/weixin_rails_middleware.git"`
+在Gemfile中：
+```ruby
+gem 'weixin_rails_middleware'
+# 如果你需要使用master代码，你可以如下：
+gem 'weixin_rails_middleware', git: "https://github.com/lanrion/weixin_rails_middleware.git"
+```
 
 * 执行 `rails generate weixin_rails_middleware:install`, 会生成:
   * `config/initializers/weixin_rails_middleware.rb`
