@@ -11,3 +11,5 @@
 [北京沃丰时代数据科技有限公司](http://www.udesk.cn/)
 
 [浙江有它网络科技有限公司](http://youtapet.com/)
+
+[麦咭妈咪Machamommy淘宝店](https://shop125436563.taobao.com/index.htm)
