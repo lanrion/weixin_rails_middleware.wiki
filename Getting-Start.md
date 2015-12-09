@@ -5,7 +5,7 @@
 ```ruby
 gem 'weixin_rails_middleware'
 # 如果你需要使用master代码，你可以如下：
-gem 'weixin_rails_middleware', git: "https://github.com/lanrion/weixin_rails_middleware.git"
+# gem 'weixin_rails_middleware', git: "https://github.com/lanrion/weixin_rails_middleware.git"
 ```
 * 执行 `rails generate weixin_rails_middleware:install`, 会生成:
   * `config/initializers/weixin_rails_middleware.rb`
