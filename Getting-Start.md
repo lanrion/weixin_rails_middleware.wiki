@@ -36,7 +36,7 @@ rails generate weixin_rails_middleware:migration public_account_model_name
 ```ruby
 class AddWeixinSecretKeyAndWeixinTokenToPublicAccounts < ActiveRecord::Migration
   def self.up
-    change_table(:public_accounts) do |t|
+    create_table(:public_accounts) do |t|
       t.string :weixin_secret_key
       t.string :weixin_token
     end
